@@ -1,0 +1,323 @@
+body {
+  background-image: url("http://localhost/latihansatu/File-web-a/img/pattern/18410.jpg");
+  font-family: "Space Grotesk", sans-serif;
+}
+/* Add this to your CSS file */
+html {
+  height: 100%;
+}
+
+body {
+ min-height:100%;
+ 
+}
+
+footer {
+  grid-row: 0;
+}
+.contact,
+.number p {
+  font-family: "Space Grotesk";
+  font-weight: 700px;
+  letter-space: 4px;
+}
+
+.contact .container a {
+  color: white;
+  text-decoration: none;
+}
+.contact {
+  background-color: rgb(0, 176, 255);
+}
+.namalabel li {
+  list-style: none;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 24px;
+}
+.namalabel,
+.link {
+  font-family: "Space Grotesk";
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+ .link a{
+  font-size: 20px;
+}
+
+.contact .container .email a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: white;
+  display: block;
+  transition: 0.6s;
+}
+
+.contact .container .email a:hover::after {
+  width: 100%;
+}
+.row {
+  font-family: "Space Grotesk";
+}
+.card-body .btn {
+  background-color: #0093e9;
+  background-image: linear-gradient(160deg, #0093e9 0%, #80d0c7 100%);
+  transition: transform 0.6s;
+  width: 75%;
+  border: none;
+  box-shadow: 2px 6px 8px 0 rgba(22, 22, 26, 0.18);
+  font-weight: bold;
+}
+
+.card-body .btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 0px 10px 2px linear-gradient(160deg, #0093e9 0%, #80d0c7 100%);
+}
+.card {
+  border: none;
+  box-shadow: 2px 6px 8px 0 rgba(22, 22, 26, 0.18);
+  transition: all 0.5s;
+}
+.card:hover {
+  border-color: rgb(13, 110, 253);
+  box-shadow: 0px 0px 10px 2px rgba(13, 110, 253, 0.6);
+}
+/* Css Footer */
+
+.footer-distributed {
+  background-color: black;
+  box-sizing: border-box;
+  width: 100%;
+  text-align: left;
+  font: bold 16px sans-serif;
+  padding: 50px 50px 60px 50px;
+  margin-top: 80px;
+  position: static;
+}
+
+.footer-distributed .footer-left,
+.footer-distributed .footer-center,
+.footer-distributed .footer-right {
+  display: inline-block;
+  vertical-align: top;
+}
+
+/* Footer left */
+
+.footer-distributed .footer-left {
+  width: 30%;
+}
+
+.footer-distributed h3 {
+  color: #ffffff;
+  font: normal 36px "space-grotesk";
+  margin: 0;
+}
+
+.footer-distributed h3 span {
+  color: #e0ac1c;
+}
+
+/* Footer links */
+
+.footer-distributed .footer-links {
+  color: #ffffff;
+  margin: 20px 0 12px;
+}
+
+.footer-distributed .footer-links a {
+  display: inline-block;
+  line-height: 1.8;
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer-distributed .footer-company-name {
+  color: #8f9296;
+  font-size: 14px;
+  font-weight: normal;
+  margin: 0;
+}
+
+/* Footer Center */
+
+.footer-distributed .footer-center {
+  width: 35%;
+}
+
+.footer-distributed .footer-center i {
+  background-color: #33383b;
+  color: #ffffff;
+  font-size: 25px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 42px;
+  margin: 10px 15px;
+  vertical-align: middle;
+}
+
+.footer-distributed .footer-center i.fa-envelope {
+  font-size: 17px;
+  line-height: 38px;
+}
+.footer-distributed .footer-center i.fa-location-dot {
+  font-size: 20px;
+  line-height: 38px;
+}
+.footer-distributed .footer-center i.fa-address-book {
+  font-size: 20px;
+  line-height: 38px;
+}
+
+.footer-distributed .footer-center p {
+  display: inline-block;
+  color: #ffffff;
+  vertical-align: middle;
+  margin: 0;
+}
+
+.footer-distributed .footer-center p span {
+  display: block;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.footer-distributed .footer-center p a {
+  color: white;
+  text-decoration: none;
+}
+.footer-distributed .footer-center p a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: white;
+  display: block;
+  transition: 0.8s;
+}
+
+.footer-distributed .footer-center p a:hover::after {
+  width: 100%;
+}
+/* Footer Right */
+
+.footer-distributed .footer-right {
+  width: 30%;
+}
+
+.footer-distributed .footer-company-about {
+  line-height: 20px;
+  color: #92999f;
+  font-size: 13px;
+  font-weight: normal;
+  margin: 0;
+}
+
+.footer-distributed .footer-company-about span {
+  display: block;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.footer-distributed .footer-icons {
+  margin-top: 25px;
+}
+
+.footer-distributed .footer-icons a {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  background-color: #33383b;
+  border-radius: 10px;
+  font-size: 20px;
+  color: #ffffff;
+  text-align: center;
+  line-height: 35px;
+  margin-right: 3px;
+  margin-bottom: 5px;
+  transition: all 0.6s;
+}
+
+.footer-distributed .footer-icons a:hover {
+  background-color: #3f71ea;
+}
+
+.footer-links a:hover {
+  color: #3f71ea;
+}
+
+@media (max-width: 880px) {
+  .footer-distributed .footer-left,
+  .footer-distributed .footer-center,
+  .footer-distributed .footer-right {
+    display: block;
+    width: 100%;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  .footer-distributed .footer-center i {
+    margin-left: 0;
+  }
+}
+/* Akhir css footer */
+
+/* Button */
+.searchBox {
+  display: flex;
+  max-width: 230px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #2f3640;
+  border-radius: 50px;
+  position: relative;
+}
+
+.searchButton {
+  color: white;
+  position: absolute;
+  right: 8px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--gradient-2, linear-gradient(90deg, #2af598 0%, #009efd 100%));
+  border: 0;
+  display: inline-block;
+  transition: all 300ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+/*hover effect*/
+button:hover {
+  color: #fff;
+  background-color: #1a1a1a;
+  box-shadow: rgba(0, 0, 0, 0.5) 0 10px 20px;
+  transform: translateY(-3px);
+}
+/*button pressing effect*/
+button:active {
+  box-shadow: none;
+  transform: translateY(0);
+}
+
+.searchInput {
+  border: none;
+  background: none;
+  outline: none;
+  color: white;
+  font-size: 15px;
+  padding: 24px 46px 24px 26px;
+}
+
+/* Akhir Button */
+
+/* dropdown */
+.btn-group{
+  font-family:"space grotesk";
+}
+/* Akhir Dropdown */

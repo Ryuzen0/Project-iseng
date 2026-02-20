@@ -1,0 +1,64 @@
+::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  font-family: "lora", sans-serif;
+}
+
+#header {
+  background-color: black;
+  color: white;
+}
+#header .judul h1 {
+  letter-spacing: 3px;
+  font-weight: bold;
+  font-family: "cormorant garamond", sans-serif;
+  font-size: 50px;
+}
+#header .row .col-md-8 .paragraf1 h1 {
+  letter-spacing: 3px;
+  font-weight: bold;
+  font-family: "cormorant garamond", sans-serif;
+  text-transform: uppercase;
+}
+#header .row .col-md-8 .paragraf1 p {
+  font-family: "lora", sans-serif;
+}
+#header .row .col-md-8 .paragraf2 h1 {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: "cormorant garamond", sans-serif;
+}
+#header .row .col-md-8 .paragraf2 p {
+  font-family: "lora", sans-serif;
+}
+
+.navbar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+.navbar .container-fluid .navbar-brand {
+  font-family: "cormorant garamond", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  letter-spacing: 3px;
+}
+.navbar .container-fluid .collapse ul {
+  padding-bottom: none;
+}
+.navbar .container-fluid .collapse ul li {
+  padding-right: 50px;
+  font-size: 25px;
+  font-family: "cormorant garamond", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.navbar .container-fluid .collapse ul li a {
+  transition: 0.5s;
+  opacity: 0.6;
+}
+.navbar .container-fluid .collapse ul li a:hover {
+  scale: 1.1;
+  opacity: 1;
+}/*# sourceMappingURL=history.css.map */

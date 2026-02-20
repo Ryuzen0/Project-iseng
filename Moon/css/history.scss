@@ -1,0 +1,79 @@
+$cmr: "cormorant garamond", sans-serif;
+$lr: "lora", sans-serif;
+$mns: "monsterrat", sans-serif;
+$ops: "open sans", sans-serif;
+::-webkit-scrollbar {
+  display: none;
+}
+body{
+    font-family: $lr;
+}
+#header{
+    background-color: black;
+    color: white;
+    .judul{
+        h1{
+            letter-spacing: 3px;
+            font-weight: bold;
+            font-family: $cmr;
+            font-size: 50px;
+        }
+    }
+    .row{
+        .col-md-8{
+            .paragraf1{
+                h1{
+                    letter-spacing: 3px;
+                    font-weight: bold;
+                    font-family: $cmr;
+                    text-transform: uppercase;
+                }
+                p{
+                    font-family: $lr;
+                }
+            }
+            .paragraf2{
+                h1{
+                    font-weight: bold;
+                    text-transform: uppercase;
+                    font-family: $cmr;
+                }
+                p{
+                    font-family: $lr;
+                }
+            }
+        }
+    }
+}
+.navbar {
+    border-bottom: 1px solid rgba($color: white, $alpha: 0.5);
+    .container-fluid {
+      .navbar-brand {
+        font-family: $cmr;
+        font-weight: 400;
+        font-style: normal;
+        color: white;
+        letter-spacing: 3px;
+      }
+      .collapse {
+        ul {
+          padding-bottom: none;
+          li {
+            padding-right: 50px;
+            font-size: 25px;
+            font-family: $cmr;
+            font-weight: 400;
+            font-style: normal;
+            a {
+              transition: 0.5s;
+              opacity: 0.6;
+            }
+            a:hover {
+              scale: 1.1;
+              opacity: 1;
+            }
+          }
+        }
+      }
+    }
+  }

@@ -1,0 +1,25 @@
+$cmr: "cormorant garamond", sans-serif;
+$lr: "lora", sans-serif;
+$mns: "monsterrat", sans-serif;
+$ops: "open sans", sans-serif;
+
+#history {
+  background-color: black;
+  .container {
+    .judul {
+      color: white;
+      h1 {
+        font-family: $lr;
+        font-weight: lighter;
+      }
+    }
+    .row {
+        .col{
+           .sejarah1{
+            font-family: $lr;
+            color: white;
+           }
+        }
+    }
+  }
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation Slider</title>
+    <!-- Link Font -->
+    <!-- Playfair Display sc-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Freeman&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Playfair display sc -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Playfair display sc -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Great vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Cormorant garamond -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Monsterrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <!-- Merriweather -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <!-- Dancing script -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet" />
+    <!-- Akhir Link Font -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    .carousel .list .item .title,
+    .carousel .list .item .topic {
+      color: rgb(101, 87, 180);
+    }
+  </style>
+  <body>
+    <header>
+      <nav>
+        <a href="wei.html" class="wei">Wei</a>
+        <a href="wu.html" class="wu">Wu</a>
+        <a href="shu.html" class="shu">Shu</a>
+        <a href="jin.html" class="jin">Jin</a>
+        <a href="index.html" class="other">Other</a>
+      </nav>
+    </header>
+
+    <!-- carousel -->
+    <div class="carousel">
+      <!-- list item -->
+      <div class="list">
+        <div class="item">
+          <img src="img/dinastywarriors_9_caopi_wei_by_zari3377_dbrkcvu-pre.jpg" />
+          <div class="content">
+            <div class="author">Wisdom of the next generation</div>
+            <div class="topic">Cao Pi</div>
+            <div class="title">WEI</div>
+            <div class="des">
+              <!-- lorem 50 -->
+              As the son of Cao Cao, the King of Wei, he was destined to inherit his father's ambition. Although he had the capability and the potential to unify the next generation, he became cold and condescending due to his upbringing
+              and high level of intelligence. However, this allowed him to become skilled in calmly evaluating any situation and responding appropriately.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors_9_zhang_he__wei_by_zari3377_dbsibcf-pre.jpg" />
+          <div class="content">
+            <div class="author">A glamorous soldier</div>
+            <div class="topic">Zhang He</div>
+            <div class="title">WEI</div>
+            <div class="des">
+              As one of the Five Generals of Wei, he was a well-rounded character with skills in the military arts, literature, and music. In addition to his well-mannered behavior, these skills gave him a fascinating charm not commonly
+              seen among his peers.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors_9_xiahou_dun__wei_by_zari3377_dbsdy4n-pre.jpg" />
+          <div class="content">
+            <div class="author">A one-eyed general who supports military rule</div>
+            <div class="topic">Xiahou Dun</div>
+            <div class="title">WEI</div>
+            <div class="des">
+              The cousin of Cao Cao, he was a courageous warrior and a superb fighter despite losing an eye in battle. A calm and level-headed leader, he was dependable to a fault and was one of Cao Cao's greatest assets in his bid for
+              supremacy.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9__cao_ren__wei_by_zari3377_dc4mfox-pre.jpg" />
+          <div class="content">
+            <div class="author">The calm shield</div>
+            <div class="topic">Cao Ren</div>
+            <div class="title">WEI</div>
+            <div class="des">
+              Cao Ren, a courageous warrior skilled in every martial art, had in him a gentle and courteous character. As he was deeply trusted by his cousin, Cao Cao, he joined his army alongside Xiahou Dun and Xiahou Yuan with hopes of
+              ending the chaotic times as quickly as possible.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- list thumnail -->
+      <div class="thumbnail">
+        <div class="item">
+          <img src="img/dinastywarriors_9_caopi_wei_by_zari3377_dbrkcvu-pre.jpg" />
+          <div class="content">
+            <div class="title">Cao Pi</div>
+            <div class="description">"I will show you the true spirit of the Sun family!"</div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors_9_zhang_he__wei_by_zari3377_dbsibcf-pre.jpg" />
+          <div class="content">
+            <div class="title">Zhang He</div>
+            <div class="description">"I will protect my family and my people with all my strength!"</div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors_9_xiahou_dun__wei_by_zari3377_dbsdy4n-pre.jpg" />
+          <div class="content">
+            <div class="title">Xiahou Dun</div>
+            <div class="description">"I will show you the true power of Wu strategy!"</div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9__cao_ren__wei_by_zari3377_dc4mfox-pre.jpg" />
+          <div class="content">
+            <div class="title">Cao Ren</div>
+            <div class="description">"With my strength and loyalty, I will crush Wu's enemies!"</div>
+          </div>
+        </div>
+      </div>
+      <!-- next prev -->
+
+      <div class="arrows">
+        <button id="prev">&lt;</button>
+        <button id="next">&gt;</button>
+      </div>
+      <!-- time running -->
+      <div class="time"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

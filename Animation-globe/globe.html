@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Globe Dunia</title>
+  </head>
+  <style>
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .globe-container {
+      width: 300px;
+      height: 300px;
+      perspective: 1000px; /* Memberikan efek 3D */
+    }
+
+    .globe {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background-color: #006994;
+      position: relative;
+      transform-style: preserve-3d;
+    }
+
+    .map {
+      width: 100%;
+      height: 100%;
+      /* background: url("img/3o046fhas9z41.webp") no-repeat center; */
+      background-size: cover; /* Ukuran background agar menutupi seluruh globe */
+      border-radius: 50%;
+      transform: translateZ(150px) rotateY(0deg); /* Pastikan gambar diposisikan tepat di permukaan globe */
+    }
+
+    /* Animasi putar */
+    @keyframes spin {
+      from {
+        transform: rotateY(0deg);
+      }
+      to {
+        transform: rotateY(360deg);
+      }
+    }
+  </style>
+  <body>
+    <div class="globe-container">
+      <div class="globe">
+        <div class="map"></div>
+      </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+      //   // or
+      //   const backgroundTexture = new THREE.TextureLoader().load("img/images.jpeg");
+      //   renderer.setClearTexture(backgroundTexture);
+      //   // Membuat sebuah adegan (scene) baru.
+      //   const scene = new THREE.Scene();
+      //   renderer.setSize(300, 300); // set renderer size to 300x300
+
+      // Membuat sebuah adegan (scene) baru.
+      const scene = new THREE.Scene();
+
+      // Membuat kamera perspektif dengan sudut pandang 75 derajat, dan aspek rasio sesuai dengan ukuran layar.
+      // Kamera ini bisa melihat objek dari jarak 0.1 hingga 1000 satuan.
+      const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+
+      // Membuat renderer WebGL untuk merender (menampilkan) adegan 3D ke dalam layar.
+      const renderer = new THREE.WebGLRenderer();
+      renderer.setSize(window.innerWidth, window.innerHeight); // Mengatur ukuran renderer sesuai ukuran jendela browser.
+      document.body.appendChild(renderer.domElement); // Menambahkan elemen renderer ke dalam body HTML.
+
+      // Membuat geometri bola dengan radius 5, serta 32 segmen vertikal dan horizontal untuk detailnya.
+      const geometry = new THREE.SphereGeometry(2, 32, 32);
+
+      // Memuat tekstur (gambar peta bumi) dari file 'img/MapOfEarth.jpg'.
+      const texture = new THREE.TextureLoader().load("img/3o046fhas9z41.webp");
+
+      // Membuat material untuk bola yang menggunakan tekstur peta bumi yang telah dimuat.
+      const material = new THREE.MeshBasicMaterial({ map: texture });
+
+      // Membuat mesh (objek 3D) dari geometri bola dan material yang sudah dibuat.
+      const sphere = new THREE.Mesh(geometry, material);
+      scene.add(sphere); // Menambahkan objek bola ke dalam adegan (scene).
+
+      // Mengatur posisi kamera agar berada 10 satuan di depan objek.
+      camera.position.z = 10;
+
+      // Fungsi untuk animasi yang terus-menerus memanggil dirinya sendiri untuk merender ulang adegan.
+      function animate() {
+        requestAnimationFrame(animate); // Meminta browser untuk menjalankan fungsi ini sebelum frame berikutnya.
+        sphere.rotation.y += 0.01; // Memutar bola di sumbu Y (rotasi horizontal) sebesar 0.01 radian setiap frame.
+        renderer.render(scene, camera); // Merender adegan dari perspektif kamera.
+      }
+
+      // **Load the background image**
+      const backgroundTexture = new THREE.TextureLoader().load("img/olena-bohovyk-6FdG9OL6JLI-unsplash.jpg"); // Load the background image from a file
+
+      // **Create a background mesh**
+      const backgroundGeometry = new THREE.PlaneGeometry(350, 350); // Create a plane geometry for the background
+      const backgroundMaterial = new THREE.MeshBasicMaterial({
+        map: backgroundTexture,
+        transparent: true, // Ini untuk mengaktifkan Transparantsinya
+        opacity: 0.5, // Set opacitynya ke 0.5 (50% Transparent)
+      }); // Create a material for the background mesh
+      const backgroundMesh = new THREE.Mesh(backgroundGeometry, backgroundMaterial); // Create the background mesh
+
+      // **Add the background mesh to the scene**
+      scene.add(backgroundMesh); // Add the background mesh to the scene
+      // **Position the background mesh**
+      backgroundMesh.position.z = -100; // Position the background mesh behind the globe
+
+      // Memulai animasi dengan memanggil fungsi animate() untuk pertama kali.
+      animate();
+    </script>
+  </body>
+</html>

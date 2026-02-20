@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Efek Intro</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <style>
+    body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+#intro-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    transition: opacity 2s ease-out; /* Animasi smooth */
+}
+
+#intro-screen.fade-out {
+    opacity: 0;
+}
+
+.background-blur {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('img/9530ccb02aa03966e7ce90b333bf2207.gif'); /* ganti dengan gambar background Anda */
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+}
+
+.overlay {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Lapisan hitam transparan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.text {
+    max-width: 600px;
+    padding: 20px;
+    z-index: 11;
+}
+
+#skip-button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#skip-button:hover {
+    background-color: #e64a19;
+}
+
+  </style>
+  <body>
+    <div id="intro-screen">
+      <div class="background-blur"></div>
+      <div class="overlay">
+        <div class="text">
+          <h1>Selamat Datang di Website Kami</h1>
+          <p>Ini adalah pengantar singkat sebelum Anda memasuki website.</p>
+          <p>Anda dapat melewati intro ini kapan saja.</p>
+          <button id="skip-button">Lewati</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="main-content" style="display: none">
+      <!-- Konten utama website Anda -->
+      <h1>Konten Website</h1>
+      <p>Selamat menikmati konten kami!</p>
+    </div>
+
+    <script>
+      document.getElementById("skip-button").addEventListener("click", function () {
+        var introScreen = document.getElementById("intro-screen");
+
+        // Tambahkan kelas 'fade-out' untuk memulai animasi
+        introScreen.classList.add("fade-out");
+
+        // Setelah animasi selesai (1 detik), sembunyikan layar intro dan tampilkan konten utama
+        setTimeout(function () {
+          introScreen.style.display = "none";
+          document.getElementById("main-content").style.display = "block";
+        }, 2000); // Waktu ini harus sama dengan durasi transition di CSS
+      });
+    </script>
+  </body>
+</html>

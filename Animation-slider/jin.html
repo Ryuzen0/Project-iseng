@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation Slider</title>
+    <!-- Link Font -->
+    <!-- Playfair Display sc-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Freeman&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Playfair display sc -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Playfair display sc -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Great vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Cormorant garamond -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Monsterrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <!-- Merriweather -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <!-- Dancing script -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet" />
+    <!-- Akhir Link Font -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    .carousel .list .item .title,
+    .carousel .list .item .topic{
+        color: rgb(90, 190, 224);
+    }
+  </style>
+  <body>
+    <header>
+      <nav>
+        <a href="wei.html" class="wei">Wei</a>
+        <a href="wu.html" class="wu">Wu</a>
+        <a href="shu.html" class="shu">Shu</a>
+        <a href="jin.html" class="jin">Jin</a>
+        <a href="index.html" class="other">Other</a>
+      </nav>
+    </header>
+
+    <!-- carousel -->
+    <div class="carousel">
+      <!-- list item -->
+      <div class="list">
+        <div class="item">
+          <img src="img/dynasty_warriors__9___zhuge_dan_jin_by_zari3377_dc4meg7-pre.jpg" />
+          <div class="content">
+            <div class="author">A stubborn man</div>
+            <div class="topic">Zhuge Dan</div>
+            <div class="title">JIN</div>
+            <div class="des">
+              <!-- lorem 50 -->
+              A member of the Zhuge Family.
+While Zhuge Liang was "the Dragon" and Zhuge Jin was "the Tiger," this young officer was jokingly called "the Dog." Through hard work, he gained a high reputation for his service to Wei.
+He was extremely serious and had a strong sense of right and wrong, but he had trouble considering the big picture as his focus was very narrow.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9___wen_yang_jin_by_zari3377_dc4mjwi-pre.jpg" />
+          <div class="content">
+            <div class="author">A young officer chasing the shadow of a hero</div>
+            <div class="topic">Wen Yang</div>
+            <div class="title">JIN</div>
+            <div class="des">
+                Son of the Wei officer, Wen Qin.
+                He had unprecedented courage and valor in battle, and his accomplishments on the battlefield were reminiscent of those of the great Zhao Yun.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9___sima_zhao_jin_by_zari3377_dc4mds9-pre.jpg" />
+          <div class="content">
+            <div class="author">The unpredictable son</div>
+            <div class="topic">Sima Zhao</div>
+            <div class="title">JIN</div>
+            <div class="des">
+              Raised by Wang Yun as his own daughter, Diaochan, a skilled singer and dancer, was considered one of the most beautiful women of her time. She agreed to participate in a plan to divide Dong Zhuo and Lu Bu and managed to get
+              close to both of them, succeeding in tearing their relationship apart. Veiled by her beauty, she carried the same burning passion like many great war heroes.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors_9__jia_chong_wu_by_zari3377_dbtplew-pre.jpg" />
+          <div class="content">
+            <div class="author">A ruthless confidant</div>
+            <div class="topic">Jia Chong</div>
+            <div class="title">JIN</div>
+            <div class="des">
+                As the son of Jia Kui of Wei, he grew to be a notable officer and a powerful politician. Seeing his skills, Sima Yi placed him on his side as a confidant along with Sima Shi and Sima Zhao.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- list thumnail -->
+      <div class="thumbnail">
+        <div class="item">
+          <img src="img/dynasty_warriors__9___zhuge_dan_jin_by_zari3377_dc4meg7-pre.jpg" />
+          <div class="content">
+            <div class="title">Zhuge Dan</div>
+            <div class="description">“I, Zhuge Dan, will not yield to anyone!”</div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9___wen_yang_jin_by_zari3377_dc4mjwi-pre.jpg" />
+          <div class="content">
+            <div class="title">Wen Yang</div>
+            <div class="description">"I will show you what courage truly means!"</div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9___sima_zhao_jin_by_zari3377_dc4mds9-pre.jpg" />
+          <div class="content">
+            <div class="title">Sima Zhao</div>
+            <div class="description">"Strength and strategy have guided us to victory!"</div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors_9__jia_chong_wu_by_zari3377_dbtplew-pre.jpg" />
+          <div class="content">
+            <div class="title">Jia Chong</div>
+            <div class="description">"The power of the heavens will destroy my enemies!"</div>
+          </div>
+        </div>
+      </div>
+      <!-- next prev -->
+
+      <div class="arrows">
+        <button id="prev">&lt;</button>
+        <button id="next">&gt;</button>
+      </div>
+      <!-- time running -->
+      <div class="time"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

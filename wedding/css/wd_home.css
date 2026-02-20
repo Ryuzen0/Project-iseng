@@ -1,0 +1,389 @@
+/* Add this media query to target screen sizes below 768px ( typical Android screen size) */
+@media only screen and (max-width: 768px) {
+  .sqt {
+    flex-direction: column; /* Change the flex direction to column */
+  }
+  .sqt > div {
+    width: 100%; /* Make each div take up the full width */
+    margin-bottom: 20px; /* Add some margin between each div */
+  }
+}
+body {
+  background: black;
+}
+.container-fluid img {
+  width: 45px;
+  border-radius: 50px;
+}
+.container-fluid li {
+  font-size: 1.2rem;
+  margin-left: 18px;
+}
+
+.container-fluid p,
+li {
+  display: inline-block;
+  margin: 0;
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.container-fluid .judul {
+  display: inline-block;
+}
+.container-fluid .judul .name_prs p {
+  display: block;
+  margin-left: 10px;
+}
+.container-fluid .judul .slogan {
+  display: block;
+  margin--left: 10px;
+  font-size: 85%;
+  font-family: "great vibes", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.judul img {
+  width: 45px;
+  border-radius: 50px;
+}
+.judul li {
+  font-size: 1.2rem;
+  margin-left: 18px;
+}
+
+.judul p,
+li {
+  display: inline-block;
+  margin: 0;
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: normal;
+  color:white;
+}
+.judul  {
+  display: inline-block;
+}
+.judul .name_prs p {
+  display: block;
+  margin-left: 10px;
+}
+.judul .slogan {
+  display: block;
+  margin--left: 10px;
+  font-size: 85%;
+  font-family: "great vibes", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/* Section Hero */
+#hero p{
+  display: block;
+  font-family: "cormorant garamond", serif;
+  font-weight: 400;
+  font-style: normal;
+  color:black;
+}
+#hero .fs1{
+  display: block;
+  color:black;
+  font-family: "alex brush", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:65px;
+}
+/* Akhir Section Hero */
+/* Section Question */
+#question h1{
+  color:black;
+  font-family: "playfair display sc", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#question p{
+  color:black;
+  font-family: "cormorant garamond", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/* Akhir Section Question */
+/* Section Why */
+#why{
+  color:black;
+  font-family: "playfair display sc", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#why h1{
+  color:black;
+  font-family: "playfair display sc", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#why p{
+  color:black;
+  font-family: "cormorant garamond", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/* Akhir Section Why */
+
+/* Section Main */
+#main h1{
+  color:white;
+  font-family: "Great vibes", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:50px;
+}
+#main h3{
+  color:white;
+  font-family: "playfair display sc", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#main .card{
+  border-radius:20px;
+}
+#main img{
+  border-radius:20px 20px 0 0;
+}
+#main p{
+  color:black;
+  font-family: "cormorant garamond", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#main ul li{
+  color:black;
+  font-family: "cormorant garamond", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:18px;
+}
+
+
+.card-body button a{
+  color: white;
+  text-decoration:none;
+}
+.card-body{
+
+}
+.card-body button{
+  transition: transform 0.6s;
+}
+.card-body button:hover{
+  transform: translateZ(50px);
+  box-shadow: 0px 0px 10px 2px linear-gradient(160deg, #0093e9 0%, #80d0c7 100%);
+}
+ 
+/* Css Footer */
+.footer-distributed {
+  background-color: rgb(33, 37, 41);
+  box-sizing: border-box;
+  width: 100%;
+  text-align: left;
+  font: bold 16px sans-serif;
+  padding: 50px 50px 60px 50px;
+  margin-top: 80px;
+  position: static;
+}
+
+.footer-distributed .footer-left,
+.footer-distributed .footer-center,
+.footer-distributed .footer-right {
+  display: inline-block;
+  vertical-align: top;
+}
+
+/* Footer left */
+
+.footer-distributed .footer-left {
+  width: 30%;
+}
+
+.footer-distributed h3 {
+  color: #ffffff;
+  font: normal 36px "space-grotesk";
+  margin: 0;
+}
+
+.footer-distributed h3 span {
+  color: #e0ac1c;
+}
+
+/* Footer links */
+
+.footer-distributed .footer-links {
+  color: #ffffff;
+  margin: 20px 0 12px;
+}
+
+.footer-distributed .footer-links a {
+  display: inline-block;
+  line-height: 1.8;
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer-distributed .footer-company-name {
+  color: #8f9296;
+  font-size: 14px;
+  font-weight: normal;
+  margin: 0;
+}
+.footer-distributed .footer-company-name strong{
+  font-family: "playfair display sc", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Footer Center */
+
+.footer-distributed .footer-center {
+  width: 35%;
+}
+
+.footer-distributed .footer-center i {
+  background-color: #33383b;
+  color: #ffffff;
+  font-size: 25px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 42px;
+  margin: 10px 15px;
+  vertical-align: middle;
+}
+
+.footer-distributed .footer-center i.fa-envelope {
+  font-size: 17px;
+  line-height: 38px;
+}
+.footer-distributed .footer-center i.fa-location-dot {
+  font-size: 20px;
+  line-height: 38px;
+}
+.footer-distributed .footer-center i.fa-address-book {
+  font-size: 20px;
+  line-height: 38px;
+}
+
+.footer-distributed .footer-center p {
+  display: inline-block;
+  color: #ffffff;
+  vertical-align: middle;
+  margin: 0;
+}
+
+.footer-distributed .footer-center p span {
+  display: block;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.footer-distributed .footer-center p a {
+  color: white;
+  text-decoration: none;
+}
+.footer-distributed .footer-center p a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: white;
+  display: block;
+  transition: 0.8s;
+}
+
+.footer-distributed .footer-center p a:hover::after {
+  width: 100%;
+}
+/* Footer Right */
+
+.footer-distributed .footer-right {
+  width: 30%;
+
+}
+.footer-distributed .footer-right strong {
+  font-family: "playfair display sc", serif;
+  font-weight: 700;
+  font-style: normal;
+
+}
+
+.footer-distributed .footer-company-about {
+  line-height: 20px;
+  color: #92999f;
+  font-size: 13px;
+  font-weight: normal;
+  margin: 0;
+}
+
+.footer-distributed .footer-company-about span {
+  display: block;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.footer-distributed .footer-icons {
+  margin-top: 25px;
+}
+
+.footer-distributed .footer-icons a {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  background-color: #33383b;
+  border-radius: 10px;
+  font-size: 20px;
+  color: #ffffff;
+  text-align: center;
+  line-height: 35px;
+  margin-right: 3px;
+  margin-bottom: 5px;
+  transition: all 0.6s;
+}
+
+.footer-distributed .footer-icons a:hover {
+  background-color: #3f71ea;
+}
+.footer-distributed .footer-icons .whatsapp:hover {
+  background-color:#28eb4c;
+}
+.footer-distributed .footer-icons .tiktok:hover {
+  background-color:black;
+}
+.footer-distributed .footer-icons .instagram:hover {
+  background-color:red;
+}
+.footer-distributed .footer-icons .facebook:hover {
+  background-color:#2b05eb;
+}
+
+
+.footer-links a:hover {
+  color: #3f71ea;
+}
+
+@media (max-width: 880px) {
+  .footer-distributed .footer-left,
+  .footer-distributed .footer-center,
+  .footer-distributed .footer-right {
+    display: block;
+    width: 100%;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  .footer-distributed .footer-center i {
+    margin-left: 0;
+  }
+}
+/* Akhir css footer */
+

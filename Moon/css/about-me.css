@@ -1,0 +1,103 @@
+::-webkit-scrollbar {
+  display: none;
+}
+
+#main {
+  width: auto;
+  height: auto;
+  background-color: black;
+  font-family: "lora", sans-serif;
+}
+#main .container .judul h1 {
+  letter-spacing: 5px;
+  font-family: "Times new roman", sans-serif;
+  font-size: 50px;
+}
+#main .container .row .col-9 {
+  font-family: "lora", sans-serif;
+  font-size: 18px;
+}
+#main .container .row .col-9 ul li {
+  list-style: decimal;
+}
+#main .container .profil {
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 5px 32px 0 rgba(255, 255, 255, 0.543);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+#main .container .profil .text {
+  margin: 0;
+  padding: 0;
+}
+#main .container .profil .text h1,
+#main .container .profil .text h2 {
+  font-family: "Times new roman", sans-serif;
+}
+#main .container .profil .text h3 {
+  letter-spacing: 3px;
+}
+#main .container .profil .text h2 {
+  letter-spacing: 2px;
+  line-height: 25px;
+}
+#main .container .img-profil img {
+  border: 5px solid white;
+  width: 200px;
+  height: 200px;
+  filter: grayscale(100%);
+  transition: 1s ease-in;
+}
+#main .container .img-profil img:hover {
+  filter: none;
+  transition: 1s ease-out;
+  box-shadow: 0 5px 40px 10px rgba(255, 255, 255, 0.607);
+}
+#main .navbar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+#main .navbar .container-fluid .navbar-brand {
+  font-family: "cormorant garamond", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  letter-spacing: 3px;
+}
+#main .navbar .container-fluid .collapse ul {
+  padding-bottom: none;
+}
+#main .navbar .container-fluid .collapse ul li {
+  padding-right: 50px;
+  font-size: 25px;
+  font-family: "cormorant garamond", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#main .navbar .container-fluid .collapse ul li a {
+  transition: 0.5s;
+  opacity: 0.6;
+}
+#main .navbar .container-fluid .collapse ul li a:hover {
+  scale: 1.1;
+  opacity: 1;
+}
+
+@keyframes textanimation {
+  0% {
+    color: darkslateblue;
+  }
+  25% {
+    color: rebeccapurple;
+  }
+  50% {
+    color: rgb(105, 105, 255);
+  }
+  75% {
+    color: rgb(35, 0, 67);
+  }
+  100% {
+    color: darkslateblue;
+  }
+}/*# sourceMappingURL=about-me.css.map */

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation Slider</title>
+    <!-- Link Font -->
+    <!-- Playfair Display sc-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Freeman&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Playfair display sc -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Playfair display sc -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Great vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Cormorant garamond -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Freeman&family=Great+Vibes&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poetsen+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <!-- Monsterrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <!-- Merriweather -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <!-- Dancing script -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet" />
+    <!-- Akhir Link Font -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    .carousel .list .item .title,
+    .carousel .list .item .topic{
+        color: rgb(101, 182, 120);
+    }
+  </style>
+  <body>
+    <header>
+      <nav>
+        <a href="wei.html" class="wei">Wei</a>
+        <a href="wu.html" class="wu">Wu</a>
+        <a href="shu.html" class="shu">Shu</a>
+        <a href="jin.html" class="jin">Jin</a>
+        <a href="index.html" class="other">Other</a>
+      </nav>
+    </header>
+
+    <!-- carousel -->
+    <div class="carousel">
+      <!-- list item -->
+      <div class="list">
+        <div class="item">
+          <img src="img/dynasty_warriors_9__zhua_yun_shu_by_zari3377_dbsid74-pre.jpg" />
+          <div class="content">
+            <div class="author">A young dragon guided by the light of benevolence</div>
+            <div class="topic">Zhao Yun</div>
+            <div class="title">SHU</div>
+            <div class="des">
+              <!-- lorem 50 -->
+              As a young warrior, he traveled the land in search for someone worthy of loyalty. Finding such qualities in Liu Bei, he ended his journey and entered Liu Bei's service wherein he becomes one of the Five Tiger Generals of Shu. Normally a calm person, he displayed ferocity in battle that shook entire armies.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9__liu_shan_shu_by_zari3377_dc4cuwc-fullview.jpg" />
+          <div class="content">
+            <div class="author">The successor of benevolence</div>
+            <div class="topic">Liu Shan</div>
+            <div class="title">SHU</div>
+            <div class="des">
+                Much was expected of Liu Shan as the son of Liu Bei, whose compassion and charisma drew together numerous heroes. However, many mistakenly thought of him as a slow and foolish son due to how he acted only after calmly considering all factors of any situation.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9__fa_zheng___shu_by_zari3377_dc4ctpe-fullview.jpg" />
+          <div class="content">
+            <div class="author">A strategist without morals</div>
+            <div class="topic">Fa Zheng</div>
+            <div class="title">SHU</div>
+            <div class="des">
+                A key figure in Liu Bei's efforts to take the land of Shu and formerly served Liu Zhang. He was a brilliant tactician, and pacified Yi Province with his strategies, as well as participated in the invasion of Hanzhong. He strongly believed in repaying his debts, whether it was for good or ill.
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors_9_xu_shu__shu_by_zari3377_dbtpltq-fullview.jpg" />
+          <div class="content">
+            <div class="author">The troubled strategist</div>
+            <div class="topic">Xu Shu</div>
+            <div class="title">SHU</div>
+            <div class="des">
+                Originally a disciple of Sima Hui, Xu Shu was a skilled military strategist and an expert swordsman. After being involved in a crime for a friend, he was soon arrested wherein he then vowed to dedicate his life to scholarly pursuits rather than swordplay. Xu Shu went on to serve Liu Bei as his military advisor, however...
+            </div>
+            <div class="buttons">
+              <button>SEE MORE</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- list thumnail -->
+      <div class="thumbnail">
+        <div class="item">
+          <img src="img/dynasty_warriors_9__zhua_yun_shu_by_zari3377_dbsid74-pre.jpg" />
+          <div class="content">
+            <div class="title">Zhao Yun</div>
+            <div class="description">"For Shu's sake, I won't take a single step back!"</div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9__liu_shan_shu_by_zari3377_dc4cuwc-fullview.jpg" />
+          <div class="content">
+            <div class="title">Liu Shan</div>
+            <div class="description">"I will do my best to defend Shu!"</div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors__9__fa_zheng___shu_by_zari3377_dc4ctpe-fullview.jpg" />
+          <div class="content">
+            <div class="title">Fa Zheng</div>
+            <div class="description">"I will show you the true power of Shu's strategy!"</div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="img/dynasty_warriors_9_xu_shu__shu_by_zari3377_dbtpltq-fullview.jpg" />
+          <div class="content">
+            <div class="title">Xu Shu</div>
+            <div class="description">"I can't deny my fate, but I will fight with everything I have!"</div>
+          </div>
+        </div>
+      </div>
+      <!-- next prev -->
+
+      <div class="arrows">
+        <button id="prev">&lt;</button>
+        <button id="next">&gt;</button>
+      </div>
+      <!-- time running -->
+      <div class="time"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

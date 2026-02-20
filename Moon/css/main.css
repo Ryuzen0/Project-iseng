@@ -1,0 +1,421 @@
+body {
+  background-image: url("img/dbf73a8240751a05ee3483aa80281da7.jpg");
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+#main .container-fluid .judul h1 {
+  font-family: "lora", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  color: white;
+  font-size: 3rem;
+}
+#main .container-fluid .judul .text2 {
+  font-size: 2rem;
+}
+#main .container-fluid .judul p {
+  font-family: "lora", sans-serif;
+}
+#main .navbar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+#main .navbar .container-fluid .navbar-brand {
+  font-family: "cormorant garamond", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  letter-spacing: 3px;
+}
+#main .navbar .container-fluid .collapse ul {
+  padding-bottom: none;
+}
+#main .navbar .container-fluid .collapse ul li {
+  padding-right: 50px;
+  font-size: 25px;
+  font-family: "cormorant garamond", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#main .navbar .container-fluid .collapse ul li a {
+  transition: 0.5s;
+  opacity: 0.6;
+}
+#main .navbar .container-fluid .collapse ul li a:hover {
+  scale: 1.1;
+  opacity: 1;
+}
+
+#intro-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  transition: opacity 2s ease-out; /* Animasi smooth */
+}
+
+#intro-screen.fade-out {
+  opacity: 0;
+}
+
+.background-blur {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: -1;
+  filter: contrast(150%) saturate(2);
+}
+.background-blur video {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.overlay {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.text {
+  max-width: 600px;
+  padding: 20px;
+  z-index: 11;
+}
+.text h1 {
+  font-family: "cormorant garamond", sans-serif;
+  font-weight: bold;
+  font-size: 40px;
+  letter-spacing: 2px;
+}
+.text p {
+  font-family: "lora", sans-serif;
+}
+
+#history {
+  padding-top: 80px;
+  background-color: black;
+  height: auto;
+}
+#history .container .judul h1 {
+  color: white;
+  font-family: "lora", sans-serif;
+}
+#history .container .col img {
+  border-radius: 30px;
+}
+#history .container .col .card {
+  border-radius: 30px;
+}
+
+#abt-moon {
+  background-color: black;
+}
+#abt-moon .container {
+  font-family: "lora", sans-serif;
+}
+
+.btn {
+  display: flex;
+  margin: 0 auto;
+  justify-content: center;
+  align-items: center;
+  width: 13rem;
+  overflow: hidden;
+  height: 3rem;
+  background-size: 300% 300%;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(1rem);
+          backdrop-filter: blur(1rem);
+  border-radius: 5rem;
+  transition: 0.5s;
+  animation: gradient_301 5s ease infinite;
+  border: double 4px transparent;
+  background-image: linear-gradient(#6f00a6, #9c00f6), linear-gradient(137.48deg, #454545 10%, #303030 45%, #5716b9 67%, #003ad8 87%);
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+}
+
+#container-stars {
+  position: absolute;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  transition: 0.5s;
+  -webkit-backdrop-filter: blur(1rem);
+          backdrop-filter: blur(1rem);
+  border-radius: 5rem;
+}
+
+strong {
+  z-index: 2;
+  font-family: "cormorant garamond", sans-serif;
+  font-size: 20px;
+  letter-spacing: 3px;
+  color: #ffffff;
+}
+
+#glow {
+  position: absolute;
+  display: flex;
+  width: 12rem;
+}
+
+.circle {
+  width: 100%;
+  height: 30px;
+  filter: blur(2rem);
+  animation: pulse_3011 4s infinite;
+  z-index: -1;
+}
+
+.circle:nth-of-type(1) {
+  background: rgba(60, 2, 131, 0.636);
+}
+
+.circle:nth-of-type(2) {
+  background: rgba(142, 81, 234, 0.704);
+}
+
+.btn:hover #container-stars {
+  z-index: 1;
+  background-color: #212121;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.btn:active {
+  border: double 4px #fe53bb;
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+  animation: none;
+}
+
+.btn:active .circle {
+  background: #fe53bb;
+}
+
+#stars {
+  position: relative;
+  background: transparent;
+  width: 200rem;
+  height: 200rem;
+}
+
+#stars::after {
+  content: "";
+  position: absolute;
+  top: -10rem;
+  left: -100rem;
+  width: 100%;
+  height: 100%;
+  animation: animStarRotate 90s linear infinite;
+}
+
+#stars::after {
+  background-image: radial-gradient(#ffffff 1px, transparent 1%);
+  background-size: 50px 50px;
+}
+
+#stars::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 170%;
+  height: 500%;
+  animation: animStar 60s linear infinite;
+}
+
+#stars::before {
+  background-image: radial-gradient(#ffffff 1px, transparent 1%);
+  background-size: 50px 50px;
+  opacity: 0.5;
+}
+
+@keyframes animStar {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-135rem);
+  }
+}
+@keyframes animStarRotate {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0);
+  }
+}
+@keyframes gradient_301 {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+@keyframes pulse_3011 {
+  0% {
+    transform: scale(0.75);
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 10px rgba(0, 0, 0, 0);
+  }
+  100% {
+    transform: scale(0.75);
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+  }
+}
+#pnjl {
+  background-color: black;
+  color: white;
+}
+#pnjl .container .judul {
+  font-family: "lora", sans-serif;
+}
+
+#picture {
+  background-color: black;
+  color: white;
+}
+#picture .container .judul {
+  font-family: "lora", sans-serif;
+}
+#picture .container .row .col {
+  width: 400px;
+  height: 500px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+#picture .container .row .col img {
+  border-radius: 10px;
+  border: 1px solid wheat;
+  width: 100%;
+  height: 100%;
+}
+
+footer {
+  background-color: gray;
+  color: white;
+  font-family: "lora", sans-serif;
+}
+footer p {
+  font-weight: bold;
+  margin: 0;
+}
+
+.card {
+  transform-style: preserve-3d;
+}
+.card .image-container {
+  transform-style: preserve-3d;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  border-radius: 30px;
+}
+.card .image-container .background {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.card .image-container .image2 {
+  position: relative;
+  transform: translate3d(0, 0, 50px);
+  transition: 0.5s;
+  z-index: 2;
+}
+.card .card-img-overlay {
+  transform: translate3d(0, 0, 80px);
+  transition: 0.5s;
+  bottom: -50px;
+}
+.card .card-img-overlay h3,
+.card .card-img-overlay p {
+  opacity: 0;
+  font-family: "lora", sans-serif;
+}
+.card .ovr2 {
+  transform: translate3d(0, 0, 80px);
+  transition: 0.5s ease-in-out;
+  top: -50px;
+}
+
+.card:hover .image-container .image2 {
+  transform: translate3d(0, 0, 50px) scale(1.2) rotate(-20deg);
+}
+.card:hover .card-img-overlay {
+  bottom: 20px;
+}
+.card:hover .card-img-overlay h3,
+.card:hover .card-img-overlay p {
+  opacity: 1;
+}
+.card:hover .ovr2 {
+  transform: translate3d(0, 0, 80px);
+  transition: 0.5s;
+  top: 10px;
+}
+
+.card::before {
+  content: "";
+  background: linear-gradient(to right, #2c3e50, #4ca1af, #000d2f, #8e44ad, #5716b9);
+  position: absolute;
+  border-radius: 30px;
+  z-index: -1;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-size: 800%;
+  width: calc(100% + 10px);
+  height: calc(100% + 15px);
+  filter: blur(8px);
+  animation: glowing 10s linear infinite;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+@keyframes glowing {
+  0% {
+    background-position: 0 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0 50%;
+  }
+}/*# sourceMappingURL=main.css.map */

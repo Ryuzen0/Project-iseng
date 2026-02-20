@@ -1,0 +1,401 @@
+.body {
+}
+h3 {
+  font-family: "space grotesk";
+}
+
+.namalabel li {
+  list-style: none;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 24px;
+}
+.namalabel,
+.link {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: <weight>;
+  font-style: normal;
+}
+ .link a{
+  font-size: 20px;
+}
+
+.carousel-inner h1,p {
+  font-family: "Space Grotesk", sans-serif;
+  color: black;
+}
+
+
+.products .container h5 {
+  font-family: "Space Grotesk";
+}
+.products .container p {
+  font-family: sans-serif;
+}
+
+#kartu {
+  background-image: none;
+  border: none;
+}
+
+.image .welcome {
+  border-radius: 100px;
+}
+/* Css Products */
+@media screen and (min-width: 567px) {
+  .cards-wrapper {
+    display: flex;
+  }
+  .card {
+    margin: 0 0.5em;
+    width: calc(100% / 3);
+  }
+  .image-wrapper {
+    height: 32vw;
+    margin: 0 auto;
+    /* display:flex;
+	align-items:center;
+	justify-content: center; */
+  }
+}
+@media screen and (max-width: 567px) {
+  .card:not(:first-child) {
+    display: none;
+  }
+
+  .kontainer {
+    margin: 10px;
+  }
+
+  .kontainer h3 {
+    font-size: 26px;
+  }
+}
+.header {
+  background-color: #0093e9;
+  background-image: linear-gradient(160deg, #0093e9 0%, #80d0c7 100%);
+}
+
+.header > .welcome > h3,
+p {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+}
+
+.header .welcome p {
+  font-size: 20px;
+}
+
+.kontainer h3,
+p {
+  font-family: "PT Sans Narrow", sans-serif;
+  letter-spacing: 2px;
+}
+
+.kontainer p {
+  margin: 0;
+}
+.container a {
+  color: black;
+  text-decoration: none;
+}
+
+.image-wrapper img {
+  max-width: 100%;
+}
+
+.card {
+  border: none;
+  box-shadow: 2px 6px 8px 0 rgba(22, 22, 26, 0.18);
+  transition: all 0.5s;
+}
+
+.card-text{
+  font-family:"poppins", sans-serif;
+  font-weight: 100;
+  font-size: 14px;
+}
+
+.carousel-inner {
+  padding: 3em;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  border-radius: 50%;
+  justify-content: center;
+  height: 5vh;
+  transform: translatY(100%);
+  margin: auto 25px;
+}
+
+.carousel-control-prev span,
+.carousel-control-next span {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.carousel-inner {
+  font-family: "space grotesk";
+}
+
+.kontainer {
+  margin: -15px auto;
+}
+
+.card:hover {
+  border-color: rgb(13, 110, 253);
+  box-shadow: 0px 0px 10px 2px rgba(13, 110, 253, 0.6);
+}
+
+.contact {
+  background-color: rgb(0, 176, 255);
+}
+
+.large {
+  border-radius: 2%;
+  width: 90%;
+}
+
+.large .card-body {
+  padding-top: -10;
+}
+
+.small {
+  width: 75%;
+  border-radius: 2%;
+}
+
+.small .carousel-inner {
+  padding: 5px;
+}
+
+.large .carousel-inner {
+  padding: 10px;
+}
+
+.card-body .btn {
+  background-color: #0093e9;
+  background-image: linear-gradient(160deg, #0093e9 0%, #80d0c7 100%);
+  transition: transform 0.6s;
+  width: 75%;
+  border: none;
+  box-shadow: 2px 6px 8px 0 rgba(22, 22, 26, 0.18);
+  font-weight: bold;
+}
+
+.card-body .btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 0px 10px 2px linear-gradient(160deg, #0093e9 0%, #80d0c7 100%);
+}
+
+.header .informasi {
+  color: white;
+  font-family: "space grotesk";
+}
+.header .informasi a {
+  text-decoration: none;
+  color: white;
+  transition: 0.5s;
+}
+
+.header .informasi a:hover {
+  color: #43f09f;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+}
+
+@media (max-height: 800px) {
+  footer {
+    position: static;
+  }
+  header {
+    padding-top: 40px;
+  }
+}
+
+/* Css Footer */
+.footer-distributed {
+  background-color: black;
+  box-sizing: border-box;
+  width: 100%;
+  text-align: left;
+  font: bold 16px sans-serif;
+  padding: 50px 50px 60px 50px;
+  margin-top: 80px;
+  position: static;
+}
+
+.footer-distributed .footer-left,
+.footer-distributed .footer-center,
+.footer-distributed .footer-right {
+  display: inline-block;
+  vertical-align: top;
+}
+
+/* Footer left */
+
+.footer-distributed .footer-left {
+  width: 30%;
+}
+
+.footer-distributed h3 {
+  color: #ffffff;
+  font: normal 36px "space-grotesk";
+  margin: 0;
+}
+
+.footer-distributed h3 span {
+  color: #e0ac1c;
+}
+
+/* Footer links */
+
+.footer-distributed .footer-links {
+  color: #ffffff;
+  margin: 20px 0 12px;
+}
+
+.footer-distributed .footer-links a {
+  display: inline-block;
+  line-height: 1.8;
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer-distributed .footer-company-name {
+  color: #8f9296;
+  font-size: 14px;
+  font-weight: normal;
+  margin: 0;
+}
+
+/* Footer Center */
+
+.footer-distributed .footer-center {
+  width: 35%;
+}
+
+.footer-distributed .footer-center i {
+  background-color: #33383b;
+  color: #ffffff;
+  font-size: 25px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 42px;
+  margin: 10px 15px;
+  vertical-align: middle;
+}
+
+.footer-distributed .footer-center i.fa-envelope {
+  font-size: 17px;
+  line-height: 38px;
+}
+.footer-distributed .footer-center i.fa-location-dot {
+  font-size: 20px;
+  line-height: 38px;
+}
+.footer-distributed .footer-center i.fa-address-book {
+  font-size: 20px;
+  line-height: 38px;
+}
+
+.footer-distributed .footer-center p {
+  display: inline-block;
+  color: #ffffff;
+  vertical-align: middle;
+  margin: 0;
+}
+
+.footer-distributed .footer-center p span {
+  display: block;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.footer-distributed .footer-center p a {
+  color: white;
+  text-decoration: none;
+}
+.footer-distributed .footer-center p a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: white;
+  display: block;
+  transition: 0.8s;
+}
+
+.footer-distributed .footer-center p a:hover::after {
+  width: 100%;
+}
+/* Footer Right */
+
+.footer-distributed .footer-right {
+  width: 30%;
+}
+
+.footer-distributed .footer-company-about {
+  line-height: 20px;
+  color: #92999f;
+  font-size: 13px;
+  font-weight: normal;
+  margin: 0;
+}
+
+.footer-distributed .footer-company-about span {
+  display: block;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.footer-distributed .footer-icons {
+  margin-top: 25px;
+}
+
+.footer-distributed .footer-icons a {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  background-color: #33383b;
+  border-radius: 10px;
+  font-size: 20px;
+  color: #ffffff;
+  text-align: center;
+  line-height: 35px;
+  margin-right: 3px;
+  margin-bottom: 5px;
+  transition: all 0.6s;
+}
+
+.footer-distributed .footer-icons a:hover {
+  background-color: #3f71ea;
+}
+
+.footer-links a:hover {
+  color: #3f71ea;
+}
+
+@media (max-width: 880px) {
+  .footer-distributed .footer-left,
+  .footer-distributed .footer-center,
+  .footer-distributed .footer-right {
+    display: block;
+    width: 100%;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  .footer-distributed .footer-center i {
+    margin-left: 0;
+  }
+}
+/* Akhir css footer */

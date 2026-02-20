@@ -1,0 +1,14 @@
+#history {
+  background-color: black;
+}
+#history .container .judul {
+  color: white;
+}
+#history .container .judul h1 {
+  font-family: "lora", sans-serif;
+  font-weight: lighter;
+}
+#history .container .row .col .sejarah1 {
+  font-family: "lora", sans-serif;
+  color: white;
+}/*# sourceMappingURL=history.css.map */

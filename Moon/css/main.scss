@@ -1,0 +1,519 @@
+body {
+  background-image: url("img/dbf73a8240751a05ee3483aa80281da7.jpg");
+  margin: 0;
+}
+$cmr: "cormorant garamond", sans-serif;
+$lr: "lora", sans-serif;
+$mns: "monsterrat", sans-serif;
+$ops: "open sans", sans-serif;
+::-webkit-scrollbar {
+  display: none;
+}
+#main {
+  .container-fluid {
+    .judul {
+      // width: 30%;
+      h1 {
+        font-family: $lr;
+        font-weight: lighter;
+        font-style: normal;
+        color: white;
+        // letter-spacing: 5px;
+        font-size: 3rem;
+      }
+      .text2 {
+        font-size: 2rem;
+      }
+      p {
+        font-family: $lr;
+      }
+    }
+  }
+  .navbar {
+    border-bottom: 1px solid rgba($color: white, $alpha: 0.5);
+    .container-fluid {
+      .navbar-brand {
+        font-family: $cmr;
+        font-weight: 400;
+        font-style: normal;
+        color: white;
+        letter-spacing: 3px;
+      }
+      .collapse {
+        ul {
+          padding-bottom: none;
+          li {
+            padding-right: 50px;
+            font-size: 25px;
+            font-family: $cmr;
+            font-weight: 400;
+            font-style: normal;
+            a {
+              transition: 0.5s;
+              opacity: 0.6;
+            }
+            a:hover {
+              scale: 1.1;
+              opacity: 1;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Css Biasa buat intro-screen
+#intro-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  transition: opacity 2s ease-out; /* Animasi smooth */
+}
+
+#intro-screen.fade-out {
+  opacity: 0;
+}
+
+.background-blur {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  // background-image: url('img/22e630269fcc634f726297ee6079a7c5.jpg'); /* ganti dengan gambar background Anda */
+  display: flex;
+  justify-content: center;
+  z-index: -1;
+  // filter: blur(5px);
+  filter: contrast(150%) saturate(2);
+  video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+.overlay {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  // background-color: rgba(0, 0, 0, 0.8); /* Lapisan hitam transparan */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.text {
+  max-width: 600px;
+  padding: 20px;
+  z-index: 11;
+  h1 {
+    font-family: $cmr;
+    font-weight: bold;
+    font-size: 40px;
+    letter-spacing: 2px;
+  }
+  p {
+    font-family: $lr;
+  }
+}
+
+#history {
+  padding-top: 80px;
+  background-color: black;
+  height: auto;
+  .container {
+    .judul {
+      h1 {
+        color: white;
+        font-family: $lr;
+      }
+    }
+    .col {
+      img {
+        border-radius: 30px;
+      }
+      .card {
+        border-radius: 30px;
+      }
+    }
+  }
+}
+
+// #about {
+//   background-color: black;
+//   .container {
+//     .judul {
+//       h1 {
+//         letter-spacing: 5px;
+//         font-family: $lr;
+//       }
+//     }
+//     .row {
+//       .col-9 {
+//         font-family: $lr;
+//         font-size: 18px;
+//       }
+//     }
+//     .profil {
+//       background: rgba(133, 133, 133, 0.151);
+//       box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+//       backdrop-filter: blur(10px);
+//       -webkit-backdrop-filter: blur(10px);
+//       border-radius: 10px;
+//       h2 {
+//         letter-spacing: 3px;
+//       }
+//       h5,
+//       h2 {
+//         font-family: $lr;
+//       }
+//     }
+//     .img-profil {
+//       img {
+//         border: 5px solid white;
+//         width: 200px;
+//         height: 200px;
+//         filter: grayscale(100%);
+//       }
+//     }
+//   }
+// }
+
+#abt-moon {
+  background-color: black;
+  .container {
+    font-family: $lr;
+  }
+}
+
+// #skip-button {
+//     // padding: 10px 20px;
+//     // margin-top: 20px;
+//     // background-color: #1579f4;
+//     color: white;
+//     // border: none;
+//     // cursor: pointer;
+//     // font-size: 20px;
+//     // transition: background-color 1s;
+//     // border-radius: 10px;
+//     font-family: $cmr;
+// }
+
+// #skip-button:hover {
+//     background-color: #e64a19;
+// }
+
+.btn {
+  display: flex;
+  margin: 0 auto;
+  justify-content: center;
+  align-items: center;
+  width: 13rem;
+  overflow: hidden;
+  height: 3rem;
+  background-size: 300% 300%;
+  cursor: pointer;
+  backdrop-filter: blur(1rem);
+  border-radius: 5rem;
+  transition: 0.5s;
+  animation: gradient_301 5s ease infinite;
+  border: double 4px transparent;
+  background-image: linear-gradient(#6f00a6, #9c00f6), linear-gradient(137.48deg, #454545 10%, #303030 45%, #5716b9 67%, #003ad8 87%);
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+}
+
+#container-stars {
+  position: absolute;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  transition: 0.5s;
+  backdrop-filter: blur(1rem);
+  border-radius: 5rem;
+}
+
+strong {
+  z-index: 2;
+  font-family: $cmr;
+  font-size: 20px;
+  letter-spacing: 3px;
+  color: #ffffff;
+  // text-shadow: 0 0 4px white;
+}
+
+#glow {
+  position: absolute;
+  display: flex;
+  width: 12rem;
+}
+
+.circle {
+  width: 100%;
+  height: 30px;
+  filter: blur(2rem);
+  animation: pulse_3011 4s infinite;
+  z-index: -1;
+}
+
+.circle:nth-of-type(1) {
+  background: rgba(60, 2, 131, 0.636);
+}
+
+.circle:nth-of-type(2) {
+  background: rgba(142, 81, 234, 0.704);
+}
+
+.btn:hover #container-stars {
+  z-index: 1;
+  background-color: #212121;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.btn:active {
+  border: double 4px #fe53bb;
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+  animation: none;
+}
+
+.btn:active .circle {
+  background: #fe53bb;
+}
+
+#stars {
+  position: relative;
+  background: transparent;
+  width: 200rem;
+  height: 200rem;
+}
+
+#stars::after {
+  content: "";
+  position: absolute;
+  top: -10rem;
+  left: -100rem;
+  width: 100%;
+  height: 100%;
+  animation: animStarRotate 90s linear infinite;
+}
+
+#stars::after {
+  background-image: radial-gradient(#ffffff 1px, transparent 1%);
+  background-size: 50px 50px;
+}
+
+#stars::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 170%;
+  height: 500%;
+  animation: animStar 60s linear infinite;
+}
+
+#stars::before {
+  background-image: radial-gradient(#ffffff 1px, transparent 1%);
+  background-size: 50px 50px;
+  opacity: 0.5;
+}
+
+@keyframes animStar {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-135rem);
+  }
+}
+
+@keyframes animStarRotate {
+  from {
+    transform: rotate(360deg);
+  }
+
+  to {
+    transform: rotate(0);
+  }
+}
+
+@keyframes gradient_301 {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes pulse_3011 {
+  0% {
+    transform: scale(0.75);
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.7);
+  }
+
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 10px rgba(0, 0, 0, 0);
+  }
+
+  100% {
+    transform: scale(0.75);
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+  }
+}
+// Akhir css biasa untuk intro
+
+// Css Penjelasan
+#pnjl {
+  background-color: black;
+  color: white;
+  .container {
+    .judul {
+      font-family: $lr;
+    }
+  }
+}
+#picture {
+  background-color: black;
+  color: white;
+  .container {
+    .judul {
+      font-family: $lr;
+    }
+    .row {
+      .col {
+        width: 400px;
+        height: 500px;
+        object-fit: cover;
+        img {
+          border-radius: 10px;
+          border: 1px solid wheat;
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+  }
+}
+
+footer {
+  background-color: gray;
+  color: white;
+  font-family: $lr;
+  p {
+    font-weight: bold;
+    margin: 0;
+  }
+}
+
+// Animasi For Card
+.card {
+  // z-index: 1;
+  transform-style: preserve-3d;
+  .image-container {
+    transform-style: preserve-3d;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 30px;
+    .background {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+    .image2 {
+      position: relative;
+      transform: translate3d(0, 0, 50px);
+      transition: 0.5s;
+      z-index: 2;
+    }
+  }
+  .card-img-overlay {
+    transform: translate3d(0, 0, 80px);
+    transition: 0.5s;
+    bottom: -50px;
+    h3,
+    p {
+      opacity: 0;
+      font-family: $lr;
+    }
+  }
+  .ovr2 {
+    transform: translate3d(0, 0, 80px);
+    transition: 0.5s ease-in-out;
+    top: -50px;
+  }
+}
+.card:hover {
+  .image-container {
+    .image2 {
+      transform: translate3d(0, 0, 50px) scale(1.2) rotate(-20deg);
+    }
+  }
+  .card-img-overlay {
+    bottom: 20px;
+    h3,
+    p {
+      opacity: 1;
+    }
+  }
+  .ovr2 {
+    transform: translate3d(0, 0, 80px);
+    transition: 0.5s;
+    top: 10px;
+  }
+}
+
+.card::before {
+  content: "";
+  background: linear-gradient(to right, #2c3e50, #4ca1af, #000d2f, #8e44ad, #5716b9);
+  position: absolute;
+  border-radius: 30px;
+  z-index: -1;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-size: 800%;
+  width: calc(100% + 10px);
+  height: calc(100% + 15px);
+  filter: blur(8px);
+  animation: glowing 10s linear infinite;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+.card:hover::before {
+  opacity: 1;
+}
+@keyframes glowing {
+  0% {
+    background-position: 0 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0 50%;
+  }
+}
+
